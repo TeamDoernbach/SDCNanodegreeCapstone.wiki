@@ -2,7 +2,7 @@
 
 Here you can find a list of helpful tips regardnig the capstone project.
 
-1. Starting client and server
+[Starting client & server](https://github.com/TeamDoernbach/SDCNanodegreeCapstone/wiki/Starting-client-and-server)
 
 
  
