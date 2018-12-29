@@ -1,8 +1,5 @@
 # Welcome to the SDC Nanodegree Capstone wiki!
 
-Here you can find a list of helpful tips regarding the capstone project.
+Here you can find the project's documentation:
 
-[Starting client & server](https://github.com/TeamDoernbach/SDCNanodegreeCapstone/wiki/Starting-client-and-server)
-
-
- 
+https://docs.google.com/document/d/1A0ScWOPGHHSoQuEz7BgOy0CdJJGazFcomuCAakUjBtQ/edit?usp=sharing
